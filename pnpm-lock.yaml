@@ -15,8 +15,8 @@ importers:
         specifier: ^17.1.0
         version: 17.1.0
       graphql-tag:
-        specifier: ^2.12.7
-        version: 2.12.7(graphql@17.1.0)
+        specifier: ^2.13.0
+        version: 2.13.0(graphql@17.1.0)
       vue:
         specifier: ^3.5.48
         version: 3.5.48
@@ -618,8 +618,8 @@ packages:
     resolution: {integrity: sha512-3hN7NaskYvMDLQY55gnW3NQ+mesEAepTqlg+VEbj7zzqEMBVNhzcGYYeqFo/TlYz6eQiFcp1HcsCZO+nGgS8zg==}
     engines: {node: '>=6.9.0'}
 
-  graphql-tag@2.12.7:
-    resolution: {integrity: sha512-xnE/NFzy+0eIesvAsREJZ284zTl/wYuBAvpsFSDhRGRdRHdnE90M21Q3xAWyYInb0J756c6x0pIQ62+vtvOs1Q==}
+  graphql-tag@2.13.0:
+    resolution: {integrity: sha512-8M0RhYj4TYS3K5e1TfplDa5x4MEHf0/RbXYfG/Y9ltWtaMr6OxFaaAZoEV8sdUadaQMkV9ACEmmLSnxTA8DAPw==}
     engines: {node: '>=10'}
     peerDependencies:
       graphql: ^0.9.0 || ^0.10.0 || ^0.11.0 || ^0.12.0 || ^0.13.0 || ^14.0.0 || ^15.0.0 || ^16.0.0 || ^17.0.0
@@ -1045,7 +1045,7 @@ snapshots:
       '@wry/equality': 0.5.7
       '@wry/trie': 0.5.0
       graphql: 17.1.0
-      graphql-tag: 2.12.7(graphql@17.1.0)
+      graphql-tag: 2.13.0(graphql@17.1.0)
       optimism: 0.18.1
       rxjs: 7.8.2
       tslib: 2.9.1
@@ -1645,7 +1645,7 @@ snapshots:
 
   gensync@1.0.0-beta.2: {}
 
-  graphql-tag@2.12.7(graphql@17.1.0):
+  graphql-tag@2.13.0(graphql@17.1.0):
     dependencies:
       graphql: 17.1.0
       tslib: 2.9.1
